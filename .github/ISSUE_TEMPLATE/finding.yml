@@ -1,0 +1,43 @@
+name: Wrong finding
+description: The check reported a problem that is not there, or missed one that is.
+labels: ["finding"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports are how the checks get better. Issues are public: share a small piece of markup, not a private URL or real customer data.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Reported, but not a real problem
+        - A real problem that was not reported
+        - Real problem, but the explanation or fix is wrong
+    validations:
+      required: true
+  - type: input
+    id: rule
+    attributes:
+      label: Rule and criterion
+      description: From the finding, for example `label` and 4.1.2. Leave empty for a missed problem.
+  - type: textarea
+    id: markup
+    attributes:
+      label: Markup
+      description: The smallest HTML (and CSS) that shows it.
+      render: html
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why you think it is wrong
+      description: What a person using a keyboard, screen reader or zoom actually gets.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SuperA11y version
+      description: Output of `npx -y supera11y --version`

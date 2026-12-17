@@ -1,0 +1,47 @@
+name: Bug
+description: Something crashed, a check did not run, or the install failed.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Leave out private URLs, screenshots of real customer data, tokens and anything secret.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error or tool output
+      description: Paste the error message or the tool result. It is shown as code.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: SuperA11y version
+      description: Output of `npx -y supera11y --version`
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Coding agent and version
+      placeholder: Claude Code 2.1.300
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS, Linux, Windows, Other]
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      description: Output of `node --version`

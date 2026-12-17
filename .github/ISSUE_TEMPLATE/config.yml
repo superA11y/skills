@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, workspace, data or billing
+    url: https://supera11y.com/support/
+    about: Anything you would rather not post in public. Email support@supera11y.com.
+  - name: Security problem
+    url: mailto:security@supera11y.com
+    about: Never open a public issue for a security problem. Email us instead.
