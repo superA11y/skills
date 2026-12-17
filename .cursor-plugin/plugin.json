@@ -1,0 +1,17 @@
+{
+  "name": "supera11y",
+  "displayName": "SuperA11y",
+  "version": "0.1.0",
+  "description": "Accessibility checks for coding agents. After every UI change your agent checks the page on your local dev server in a real browser (axe-core, IBM Equal Access, a keyboard walk, reflow and text spacing), sees only the problems its change introduced, and fixes them. Runs on your machine; nothing is uploaded unless you connect a SuperA11y workspace.",
+  "author": {
+    "name": "SuperA11y",
+    "email": "support@supera11y.com"
+  },
+  "homepage": "https://supera11y.com",
+  "repository": "https://github.com/superA11y/skills",
+  "license": "MIT",
+  "keywords": ["accessibility", "a11y", "wcag", "axe-core", "mcp", "coding-agent"],
+  "logo": ".claude-plugin/icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

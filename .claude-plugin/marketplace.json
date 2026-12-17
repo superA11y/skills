@@ -1,0 +1,15 @@
+{
+  "name": "supera11y",
+  "description": "SuperA11y plugins: accessibility checks for coding agents.",
+  "owner": {
+    "name": "SuperA11y",
+    "url": "https://supera11y.com"
+  },
+  "plugins": [
+    {
+      "name": "supera11y",
+      "source": "./",
+      "description": "Your agent checks the accessibility of each page it changes, on your local dev server, and fixes what its change broke."
+    }
+  ]
+}

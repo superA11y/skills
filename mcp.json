@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "supera11y": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "supera11y"]
+    }
+  }
+}

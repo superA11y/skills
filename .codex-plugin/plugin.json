@@ -1,0 +1,34 @@
+{
+  "name": "supera11y",
+  "version": "0.1.0",
+  "description": "Your agent checks the accessibility of each page it changes, on your local dev server, and fixes what its change broke.",
+  "author": {
+    "name": "SuperA11y",
+    "email": "support@supera11y.com",
+    "url": "https://supera11y.com"
+  },
+  "homepage": "https://supera11y.com",
+  "repository": "https://github.com/superA11y/skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SuperA11y",
+    "shortDescription": "Accessibility checks for UI changes",
+    "longDescription": "Accessibility checks for coding agents. After every UI change your agent checks the page on your local dev server in a real browser (axe-core, IBM Equal Access, a keyboard walk, reflow and text spacing), sees only the problems its change introduced, and fixes them. Runs on your machine; nothing is uploaded unless you connect a SuperA11y workspace.",
+    "developerName": "SuperA11y",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://supera11y.com",
+    "supportURL": "https://github.com/superA11y/skills/issues",
+    "privacyPolicyURL": "https://supera11y.com/legal/privacy",
+    "termsOfServiceURL": "https://supera11y.com/legal/terms",
+    "defaultPrompt": [
+      "Add a phone number field to the contact form",
+      "Check the accessibility of http://localhost:3000/settings"
+    ],
+    "brandColor": "#FF143D",
+    "brandColorDark": "#FF143D",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
+  },
+  "mcpServers": "./mcp.json"
+}
