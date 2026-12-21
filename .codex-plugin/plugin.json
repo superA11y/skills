@@ -1,6 +1,6 @@
 {
   "name": "supera11y",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your agent checks the accessibility of each page it changes, on your local dev server, and fixes what its change broke.",
   "author": {
     "name": "SuperA11y",

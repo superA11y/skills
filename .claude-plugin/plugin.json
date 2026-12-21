@@ -2,7 +2,7 @@
   "name": "supera11y",
   "displayName": "SuperA11y",
   "description": "Accessibility checks for coding agents. After every UI change your agent checks the page on your local dev server in a real browser (axe-core, IBM Equal Access, a keyboard walk, reflow and text spacing), sees only the problems its change introduced, and fixes them. Runs on your machine; nothing is uploaded unless you connect a SuperA11y workspace.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "SuperA11y",
     "email": "support@supera11y.com",
@@ -11,7 +11,7 @@
   "homepage": "https://supera11y.com",
   "repository": "https://github.com/superA11y/skills",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://supera11y.com/docs",
+  "documentationUrl": "https://docs.supera11y.com",
   "supportUrl": "https://github.com/superA11y/skills/issues",
   "privacyPolicyUrl": "https://supera11y.com/legal/privacy",
   "termsOfServiceUrl": "https://supera11y.com/legal/terms",
