@@ -1,8 +1,8 @@
 {
   "name": "supera11y",
   "displayName": "SuperA11y",
-  "description": "Accessibility checks for coding agents. After every UI change your agent checks the page on your local dev server in a real browser (axe-core, IBM Equal Access, a keyboard walk, reflow and text spacing), sees only the problems its change introduced, and fixes them. Runs on your machine; nothing is uploaded unless you connect a SuperA11y workspace.",
-  "version": "0.1.1",
+  "description": "Accessibility checks for coding agents. After every UI change your agent checks the page on your local dev server in a real browser (axe-core, IBM Equal Access, a keyboard walk, reflow and text spacing), sees only the problems its change introduced, and fixes them. The browser runs on your machine and our server judges what it measured, so the checks need a free SuperA11y account. Without one you get a basic result from axe-core and IBM Equal Access, and nothing about your pages is sent.",
+  "version": "0.1.2",
   "author": {
     "name": "SuperA11y",
     "email": "support@supera11y.com",

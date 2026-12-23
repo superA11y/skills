@@ -2,7 +2,7 @@
 
 Accessibility checks for coding agents. After every UI change, your agent checks the page on your local dev server in a real browser, sees only the problems its change introduced, and fixes them before it says the task is done. You do not need to know accessibility rules, and you do not have to ask.
 
-The checks run on your machine: axe-core, IBM Equal Access, a real keyboard walk (traps, hidden and obscured focus, focus-ring contrast), reflow at 320×256 and text spacing. Each run is compared with a starting point (a baseline) kept in your project's `.a11y/` folder.
+The browser runs on your machine: axe-core, IBM Equal Access, a real keyboard walk (traps, hidden and obscured focus, focus-ring contrast), reflow at 320×256 and text spacing. Each run is compared with a starting point (a baseline) kept in your project's `.a11y/` folder. Our server judges what the browser measured, so the checks need a free account.
 
 This repo holds the skill and the plugin settings. The check itself is the [`supera11y`](https://www.npmjs.com/package/supera11y) package on npm, which the plugin starts with `npx`.
 
@@ -34,6 +34,12 @@ claude mcp add supera11y -- npx -y supera11y
 
 For other agents, add a stdio server that runs `npx -y supera11y` (see [`mcp.json`](mcp.json)). It needs Node 20 or later, and downloads a browser on first run if Google Chrome is not installed.
 
+Then connect your machine once. Your browser opens; sign in and approve:
+
+```bash
+npx -y supera11y connect
+```
+
 The skill, into every coding agent the CLI finds on your machine:
 
 ```bash
@@ -54,7 +60,7 @@ The session is saved in `.a11y/` and ignored by git. Neither the tool nor the ag
 
 ## What is uploaded
 
-Nothing, by default. Results stay in `.a11y/` on your machine. If you run `npx -y supera11y connect` and sign in to a SuperA11y workspace, findings and screenshots from each run are sent to it so you can see history in the dashboard. You can turn that off per project, and `npx -y supera11y disconnect` removes the connection.
+Nothing until you run `npx -y supera11y connect` and sign in to a SuperA11y workspace, which the full check needs. Each run then sends what the browser measured, so our server can judge it (that is not kept), and uploads its findings, screenshots and a small picture of the page, so you can see history in the dashboard. `npx -y supera11y disconnect` stops both; what is left is a basic result from axe-core and IBM Equal Access.
 
 ## What it does not tell you
 
